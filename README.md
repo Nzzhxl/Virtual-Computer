@@ -22,3 +22,4 @@ boot process, firmware, operating system, desktop environment, applications, and
 ### - ~~**Shutdown**~~
 ### - **Restart**
 ### - **Sounds**
+### - **External Apps Support**
