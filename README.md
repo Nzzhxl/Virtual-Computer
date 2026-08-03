@@ -7,7 +7,7 @@ boot process, firmware, operating system, desktop environment, applications, and
 ### - ~~**Firmware Splash Screen**~~
 ### - ~~**BIOS**~~
 ### - ~~**Boot Manager**~~
-### - **Custom OS**
+### - **External OS Support**
 <details>
 <summary><h3><del>Windows</del></h3></summary>
   
@@ -16,10 +16,12 @@ boot process, firmware, operating system, desktop environment, applications, and
 - ~~**Start Menu**~~
 - **Icons**
 - **Apps**
+- **Games**
+- **External Apps Support**
 </details>
 
 ### - **Linux**
 ### - ~~**Shutdown**~~
 ### - **Restart**
 ### - **Sounds**
-### - **External Apps Support**
+### - **External Sounds Support**
