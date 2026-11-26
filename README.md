@@ -22,6 +22,6 @@ boot process, firmware, operating system, desktop environment, applications, and
 
 ### - **Linux**
 ### - ~~**Shutdown**~~
-### - **Restart**
+### - ~~**Restart**~~
 ### - **Sounds**
 ### - **External Sounds Support**
